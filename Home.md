@@ -1,6 +1,4 @@
-# Intro:
-
-
+# ExorQuest:
 
 Welcome to our 2D Role-playing video game. This game is about 4 characters: Exorcist, Chaman, Priest, Paladin. The fallen angel destroyed the world and underworld balance, opened portals from the underworld, in order to coquer the human world. You will either lose everything including you own life and have to live in constant danger and fear, or clear out this world to live safely. Gathering other demon destoyers and evict underworld creatures from human relarm. Start and travel 4 regions to find the fallen angel and clear the world, but be careful to not lose your head on the way!
 
