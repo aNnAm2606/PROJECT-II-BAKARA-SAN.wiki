@@ -12,7 +12,7 @@ Welcome to our 2D Role-playing video game. This game is about 4 characters: Exor
 
 
 # About us:
-
+"Bakara~san" is a group of 7 students in Video Game Design and Development degree. Here are our roles and GitHub links:
 
 ![](https://lh3.googleusercontent.com/lF8qJxxcNTivmiEHc15zFkiTu-xrdcoEsCCOhaY22BUMo0E-5MEGfvOt901crCo-7R29xA=s5000)
 
