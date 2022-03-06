@@ -13,6 +13,7 @@ Welcome to our 2D Role-playing video game. This game is about 4 characters: Exor
 
 # About us:
 
+
 ![](https://lh3.googleusercontent.com/lF8qJxxcNTivmiEHc15zFkiTu-xrdcoEsCCOhaY22BUMo0E-5MEGfvOt901crCo-7R29xA=s5000)
 
 - Jose Antonio Atencia Ordóñez. Github Account: [JedTyde](https://github.com/JedTyde)  
