@@ -45,4 +45,15 @@ Welcome to our 2D Role-playing video game. This game is about 4 characters: Exor
 
               - Music Artist, UI.
 
+# Contents :
+
+- [1. Game Design Document (GDD).](https://github.com/aNnAm2606/PROJECT-II-BAKARA-SAN/wiki/1.-Game-Design-Document-(GDD).)
+- [2. Tech Design Document](https://github.com/aNnAm2606/PROJECT-II-BAKARA-SAN/wiki/2.-Tech-Design-Document)
+- [3. Production Plan](https://github.com/aNnAm2606/PROJECT-II-BAKARA-SAN/wiki/3.-Production-Plan)
+- [4. GUI Design Document](https://github.com/aNnAm2606/PROJECT-II-BAKARA-SAN/wiki/4.-GUI-Design-Document)
+- [5. Art Bible](https://github.com/aNnAm2606/PROJECT-II-BAKARA-SAN/wiki/5.-Art-Bible)
+- [6. Audio Bible](https://github.com/aNnAm2606/PROJECT-II-BAKARA-SAN/wiki/6.-Audio-Bible)
+- [7. QA Workflow](https://github.com/aNnAm2606/PROJECT-II-BAKARA-SAN/wiki/7.-QA-Workflow)
+
+
 
