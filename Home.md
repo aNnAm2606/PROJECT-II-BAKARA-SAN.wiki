@@ -1,7 +1,10 @@
 # ExorQuest:
 
-Welcome to our 2D Role-playing video game. This game is about 4 characters: Exorcist, Chaman, Priest, Paladin. The fallen angel destroyed the world and underworld balance, opened portals from the underworld, in order to coquer the human world. You will either lose everything including you own life and have to live in constant danger and fear, or clear out this world to live safely. Gathering other demon destoyers and evict underworld creatures from human relarm. Start and travel 4 regions to find the fallen angel and clear the world, but be careful to not lose your head on the way!
+ExorQuest is a 2D Turn-based RPG with strategy elements. 
 
+The world of ExorQuest is one of religion and mysticism, where demons and spirits are an objective fact. In this world, there are 4 Kingdoms: Primus Mundis, The Land of Faith; Nikoku, The Land of Tradition; Mintredje, The Land of Brotherhood; and Isiné, The Land of Creation. These four Kingdoms lived in peace, each venerating their own Gods, and fighting evil in their unique ways. One day, the arrival of a strange merchant and his powerful inventions put this peace in danger. These fateful inventions, named "Soul Relics", ended up letting the creatures of the underworld free, giving demons, spirits and ghouls complete acces to our world, and raging a war which noone was prepared for. It's up to the 4 brave exorcists to clean up this mess, and to destroy the four Demonic Kings that have taken control of the regions.
+
+Gameplay-wise, ExorQuest isn't your standard RPG. The turn-based combat takes position into account, using a 4x2 grid. When attacking and taking defense in this grid, you'll need to take your position into account, as well as the position of your party members and enemies. Beating enemies with this combat system is so satisfying!
 
 
 ![](https://lh3.googleusercontent.com/dr7dFv4rVDi_EIp49WDwyDWJgOWmgGpCsRYSCcEMAVOTecA6mZusKGiDjBwsdcg3BUpVMA=s1500)
@@ -25,7 +28,7 @@ Welcome to our 2D Role-playing video game. This game is about 4 characters: Exor
 
 - Pau García Quiroga. Github Account: [PaGaQi](https://github.com/PaGaQi)
 
-              - Game Designer.  
+              - Game Designer, Writer.  
 
 
 - Pablo Llorente del Castillo. Github Account: [Xymaru](https://github.com/Xymaru)
